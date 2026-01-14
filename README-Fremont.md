@@ -307,34 +307,12 @@ The project includes various visualization techniques:
 - [ ] **API Development**: Serve predictions via REST API
 - [ ] **Deep Learning**: LSTM networks for advanced forecasting
 
-## 🤝 Contributing
 
-Contributions are welcome! Here's how you can help:
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/NewAnalysis`)
-3. Commit your Changes (`git commit -m 'Add seasonal decomposition'`)
-4. Push to the Branch (`git push origin feature/NewAnalysis`)
-5. Open a Pull Request
-
-### Areas for Contribution
-- Additional analysis techniques
-- New visualizations
-- Code optimization
-- Documentation improvements
-- Bug fixes
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 📧 Contact
-
 **Veera Ajay Kumar Angajala**
-- Email: your.email@example.com
-- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Portfolio: [Your Portfolio](https://yourportfolio.com)
+- Email: ajay01.jobs@gmail.com
+- LinkedIn: [Veera Angajala](https://linkedin.com/in/yourprofile)
 
 ## 🙏 Acknowledgments
 
